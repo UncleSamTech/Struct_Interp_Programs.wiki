@@ -1,6 +1,11 @@
 * Building Abstractions with Procedures
 
 Elements of Programming
+
+(define (sum-of-squares x y)
+  (+ (square x) (square y)))
+
+
 Procedures and Processes they Generate
 Formulating Abstractions with Higher-Order Procedures
 
