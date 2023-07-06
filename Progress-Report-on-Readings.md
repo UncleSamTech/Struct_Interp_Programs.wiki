@@ -2,8 +2,8 @@
 
 Elements of Programming
 
-(define (sum-of-squares x y)
-  (+ (square x) (square y)))
+`(define (sum-of-squares x y)`
+  `(+ (square x) (square y)))`
 
 
 Procedures and Processes they Generate
